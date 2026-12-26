@@ -1,0 +1,9 @@
+# Kredensial WiFi lokal (JANGAN commit)
+main/wifi_credentials.h
+main/secrets.h
+
+# Build ESP8266_RTOS_SDK
+build/
+sdkconfig.old
+__pycache__/
+*.pyc
